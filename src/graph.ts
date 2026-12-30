@@ -1,4 +1,4 @@
-import get from './deepGet.ts';
+import get from './deep-get.ts';
 import type { Cycle, DependencyGraph, DuplicateKey, GraphOptions, Key, Node, SortModeEnum, SortResult } from './types.ts';
 import { SortMode } from './types.ts';
 

@@ -1,2 +1,2 @@
-export { default } from './Graph.ts';
+export { default } from './graph.ts';
 export * from './types.ts';
